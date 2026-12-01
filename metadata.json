@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Bridge — Enterprise Integration Platform",
+  "description": "AI-powered enterprise application integration control plane connecting 14+ cloud applications across Node.js, FastAPI, PostgreSQL, and MongoDB with JWT, OAuth 2.0, and RBAC.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
